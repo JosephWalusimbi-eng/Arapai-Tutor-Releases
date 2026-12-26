@@ -4,6 +4,8 @@
 
 The project is named after Arapai, a community in Soroti District, Uganda.
 
+**The first version is being prepared. The download is not here yet.**
+
 ## Install
 
 1. Download `ArapaiTutor-Setup.exe` from the [latest release](../../releases/latest).
