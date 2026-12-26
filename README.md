@@ -41,4 +41,4 @@ Results, added documents and added models stay on the computer, in `%LOCALAPPDAT
 
 [Arapai Studies](https://github.com/JosephWalusimbi-eng/Arapai-Studies-Releases) is a separate free app for Windows and Android. It turns your own lecture notes into lessons, a study plan and quizzes.
 
-Contact: arapaigroup@gmail.com
+[Privacy policy](PRIVACY_POLICY.md) · [Open-source licences](licences.txt) · Contact: arapaigroup@gmail.com
