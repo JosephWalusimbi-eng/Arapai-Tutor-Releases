@@ -4,8 +4,6 @@
 
 The project is named after Arapai, a community in Soroti District, Uganda.
 
-**The first version is being prepared. The download is not here yet.**
-
 ## Install
 
 1. Download `ArapaiTutor-Setup.exe` from the [latest release](../../releases/latest).
@@ -20,12 +18,12 @@ You need 64-bit Windows 10 or 11 and about 1 GB of free disk space. The download
 
 | Part | What the student gets |
 |---|---|
-| **Quadratics** | Four quick questions, a checked explanation, worked examples, then practice that gets harder or easier. Six topics, 90 practice questions. |
-| **CBC-Learn** | 52 short scenario questions, answered in the student's own words |
+| **Lessons** | Linear equations, quadratic equations and electric circuits: 14 topics with 210 practice questions. Each topic has four quick questions, a checked explanation, worked examples, then practice that gets harder or easier. |
+| **CBC-Learn** | 80 short scenario questions in eight science and technical topics, answered in the student's own words |
 | **Chat** | Ask a question and choose one of four levels of explanation |
 | **Your documents** | Add PDF notes and the chat can use their pages. The passage it read is shown under the answer. |
 
-Rules mark every mathematics answer, and the explanations were written and checked in advance. The light model is not used there, and a stronger one only puts them in its own words when asked.
+Rules mark every answer in the lessons, and the explanations were written and checked in advance. The light model is not used there, and a stronger one only puts them in its own words when asked.
 
 **Check what the chat tells you.** Small language models make mistakes, and the light model makes many. Scenario answers are marked by matching words, so treat those marks as hints, not grades.
 
