@@ -1,7 +1,7 @@
-Arapai Tutor includes these open-source parts.
+Arapai Tutor includes these open-source parts. The language models are not included: the app gets one only when you ask.
 
-TinyLlama 1.1B Chat v1.0 (language model): Apache License 2.0. https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0
-The full text of the Apache License 2.0 is at https://www.apache.org/licenses/LICENSE-2.0
+Llama 3.2 3B: Built with Llama. Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved. https://www.llama.com/llama3_2/license/
+Gemma 4 E2B: Gemma 4 by Google, Apache License 2.0. https://www.apache.org/licenses/LICENSE-2.0
 
 ======================================================================
 altair 5.5.0  ['Copyright (c) 2015-2023, Vega-Altair Developers']
